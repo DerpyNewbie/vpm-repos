@@ -1,9 +1,9 @@
 {
     "name":"DerpyNewbie",
     "id":"dev.derpynewbie.vpm",
-    "url":"https://derpynewbie.github.io/vpm-repos/index.json",
+    "url":"https://vpm.derpynewbie.dev/index.json",
     "author":{
-        "email":"derpynewbie@gmail.com",
+        "email":"contact@derpynewbie.dev",
         "name":"DerpyNewbie",
         "url":"https://github.com/derpynewbie"
     },
