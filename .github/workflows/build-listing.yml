@@ -50,7 +50,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Move dirs to match URL endpoint
-        run: mkdir -p $GITHUB_WORKSPACE/${{env.listPublishDirectory}}/vpm-repos && find $GITHUB_WORKSPACE/${{env.listPublishDirectory}} -mindepth 1 -maxdepth 1 ! -name vpm-repos -exec mv -t $GITHUB_WORKSPACE/${{env.listPublishDirectory}}/vpm-repos +
+        run: mkdir -p $GITHUB_WORKSPACE/${{env.listPublishDirectory}}/vpm-repos && find $GITHUB_WORKSPACE/${{env.listPublishDirectory}} -mindepth 1 -maxdepth 1 ! -name vpm-repos -exec mv -t $GITHUB_WORKSPACE/${{env.listPublishDirectory}}/vpm-repos {} +
           
       - name: Deploy to cloudflare pages
         uses: cloudflare/wrangler-action@v4
