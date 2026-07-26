@@ -1,2 +1,2 @@
 # vpm-repos
-https://derpynewbie.github.io/vpm-repos
+https://vpm.derpynewbie.dev
