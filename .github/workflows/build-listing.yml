@@ -48,6 +48,9 @@ jobs:
         run: ${{env.pathToCi}}/build.cmd BuildMultiPackageListing --root ${{env.pathToCi}} --list-publish-directory $GITHUB_WORKSPACE/${{env.listPublishDirectory}}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Move dirs to match URL endpoint
+        run: mkdir -P $GITHUB_WORKSPACE/${{env.listPublishDirectory}}/vpm-repos && mv $GITHUB_WORKSPACE/${{env.listPublishDirectory}} $GITHUB_WORKSPACE/${{env.listPublishDirectory}}/vpm-repos
           
       - name: Deploy to cloudflare pages
         uses: cloudflare/wrangler-action@v4
