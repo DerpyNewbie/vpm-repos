@@ -10,7 +10,6 @@ on:
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pages: write
   id-token: write
   
 # Allow one concurrent deployment
@@ -21,14 +20,12 @@ concurrency:
 env:
   listPublishDirectory: Website
   pathToCi: ci
+  pageUrl: https://derpynewbie.dev/vpm-repos
 
 jobs:
   
   build-listing:
     name: build-listing
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       
