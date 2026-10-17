@@ -15,6 +15,7 @@
     "githubRepos":[
         "derpynewbie/NewbieCommons",
         "derpynewbie/NewbieLogger",
-        "derpynewbie/VoiceComms"
+        "derpynewbie/VoiceComms",
+        "derpynewbie/NewbieI18n"
     ]
 }
