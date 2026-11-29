@@ -16,6 +16,7 @@
         "derpynewbie/NewbieCommons",
         "derpynewbie/NewbieLogger",
         "derpynewbie/VoiceComms",
-        "derpynewbie/NewbieI18n"
+        "derpynewbie/NewbieI18n",
+        "derpynewbie/NetReplica"
     ]
 }
